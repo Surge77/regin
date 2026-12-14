@@ -10,20 +10,20 @@ requires-python = ">=3.11"
 license = { text = "MIT" }
 dependencies = [
     "anthropic==0.117.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "pathspec==0.12.1",
-    "pydantic==2.13.4",
-    "pydantic-settings==2.8.1",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
     "rich==15.0.0",
-    "tenacity==9.1.2",
-    "typer==0.27.0",
+    "tenacity==9.2.1",
+    "typer==0.29.3",
 ]
 
 [project.optional-dependencies]
 # Only the benchmark sweep needs a Docker daemon, so the agent itself stays installable
 # on a machine without one. `uvx regin` must work on a clean box.
 bench = [
-    "docker==7.1.0",
+    "docker==7.2.0",
 ]
 # MCP is an ecosystem convenience, not part of the measured agent. Keeping it optional
 # means a benchmark install stays minimal and reproducible.
@@ -31,12 +31,12 @@ mcp = [
     "mcp==1.9.4",
 ]
 dev = [
-    "pyright==1.1.406",
+    "pyright==1.1.414",
     "pytest==8.4.2",
-    "pytest-asyncio==1.0.0",
+    "pytest-asyncio==1.5.0",
     "pytest-cov==6.1.1",
-    "respx==0.22.0",
-    "ruff==0.12.2",
+    "respx==0.23.1",
+    "ruff==0.17.7",
 ]
 
 [project.scripts]
